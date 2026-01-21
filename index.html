@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body
+        {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 40px;
+            background-color: #92fbff;
+
+            position: absolute;
+            top: 50%;
+            left: 50%;
+
+
+            transform: translate(-50%, -50%);   
+        }
+        .box
+        {
+            border: 5px solid black;
+            padding: 20px;
+            text-align: center;
+            background-color: #8cdcf3;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+        <div class="box" id="result">
+        </div>
+
+    <script>
+
+        //two values
+        let var1= parseFloat(prompt("Enter first value: "));
+        let var2= parseFloat(prompt("Enter second value: "));
+
+        //addition of two values
+        sum=var1+var2;
+
+
+        //subtraction of two values
+        diff=var1-var2;
+
+        //multiplication of two values
+        prod=var1*var2;
+
+        //division of two values
+        quoti=var1/var2;
+
+
+        document.getElementById("result").innerHTML=
+        "<h2>Javascript calculator</h2>" +
+        "<p>First value: " + var1 + "</p>" +
+        "<p>Second value: " + var2 + "</p>" +
+        "<p>Addition</p>" +
+        + var1 + " + " + var2 + " = " + sum +
+        "<p>Subtraction</p>" +
+        + var1 + " - " + var2 + " = " + diff +
+        "<p>Multiplication</p>" +
+        + var1 + " * " + var2 + " = " + prod +
+        "<p>Division</p>" +
+        + var1 + " / " + var2 + " = " + quoti +"</p>";
+
+    </script>
+    
+</body>
+</html>
